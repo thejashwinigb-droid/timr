@@ -1,0 +1,728 @@
+xrun(64): 20.09-s009: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s009: Started on Dec 03, 2026 at 00:00:59 IST
+irun
+	-access +rwc
+	tim_anchor_tracker.sv
+	tb_tim_anchor_tracke.sv
+xrun: *W,NCEXDEP: Executable (irun) is deprecated. Use (xrun) instead.
+Loading snapshot worklib.tb_tim_anchor_tracker:sv .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /tools/cadence_march2021/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> run
+
+================================================
+       M3 TIM ANCHOR TRACKER TESTBENCH
+================================================
+
+TEST 1: Reset
+PASS: Reset anchor time
+PASS: Reset last sync time
+PASS: Anchor invalid after reset
+
+TEST 2: Peripheral initial synchronization
+PASS: Peripheral captures RX anchor
+PASS: Peripheral updates last sync
+PASS: Peripheral anchor becomes valid
+PASS: Next anchor calculation
+
+TEST 3: Peripheral predicted anchor
+PASS:  advances by connection interval
+PASS: Last sync unchanged before RX
+
+TEST 4: Peripheral resynchronization
+PASS: r corrected from received packet
+PASS: ync updated from received packet
+PASS: ext anchor uses corrected anchor
+
+TEST 5: Missed Peripheral event
+PASS: chor advances after missed event
+PASS: ync unchanged after missed event
+PASS: d time when now equals last sync
+PASS: Elapsed time after one interval
+
+TEST 6: Multiple missed events
+PASS: ple missed events advance anchor
+PASS: Last sync remains unchanged
+
+TEST 7: First RX synchronization wins
+PASS: First RX sync updates anchor
+PASS: First RX sync updates last sync
+PASS: nd RX sync ignored in same event
+PASS: X sync does not change last sync
+
+TEST 8: Simultaneous event tick and RX sync
+PASS: amp wins over nominal prediction
+PASS: aneous RX sync updates last sync
+
+TEST 9: New anchor load
+PASS: New anchor loaded
+PASS: New anchor does not fake RX sync
+PASS: Next anchor after new anchor
+
+TEST 10: Central first transmission
+PASS: entral predicted anchor advances
+PASS: rst TX corrects predicted anchor
+PASS: Central anchor valid
+
+TEST 11: Central duplicate transmission
+PASS: Second TX ignored in same event
+
+TEST 12: Central next event
+PASS: Central next predicted anchor
+PASS: rst TX corrects predicted anchor
+
+TEST 13: Simultaneous event tick and TX
+PASS: amp wins over nominal prediction
+
+TEST 14: 32-bit timer rollover
+PASS: sed time supports timer rollover
+PASS: Anchor addition wraps at 32 bits
+PASS: Next anchor after rollover
+
+TEST 15: Randomized Peripheral stress
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+PASS: Random Peripheral anchor
+PASS: Random Peripheral last sync
+PASS: Random next anchor
+
+TEST 16: Minimum legal connection interval
+PASS: Minimum interval next anchor
+PASS: imum interval anchor advancement
+
+TEST 17: Maximum legal connection interval
+PASS: imum interval anchor advancement
+PASS: Maximum interval next anchor
+
+TEST 18: Zero connection interval robustness
+PASS: interval does not advance anchor
+PASS: Zero interval next anchor holds
+
+TEST 19: Missed events followed by resynchronization
+PASS: missed events advance prediction
+PASS: c unchanged during missed events
+PASS:  corrects accumulated prediction
+PASS: Last sync updated after recovery
+
+TEST 20: New anchor priority over event and RX
+PASS: ew anchor wins over event and RX
+PASS: ity preserves previous last sync
+PASS: emains valid after priority load
+
+TEST 21: Central new anchor priority over event and TX
+PASS: ew anchor wins over event and TX
+PASS: w anchor does not update RX sync
+PASS: Central anchor remains valid
+
+TEST 22: Randomized Central stress
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+PASS: Random Central anchor
+PASS: ndom Central last sync unchanged
+PASS: Random Central next anchor
+
+TEST 23: Legal interval multiple of 1.25 ms
+PASS: 8750 us connection interval
+PASS: 8750 us next anchor
+
+================================================
+       M3 TIM ANCHOR TRACKER TEST COMPLETED
+================================================
+Total checks : 655
+Errors       : 0
+RESULT: ALL TESTS PASSED
+================================================
+Simulation complete via $finish(1) at time 9881 NS + 0
+./tb_tim_anchor_tracke.sv:2289         $finish;
+xcelium> exit
+TOOL:	xrun(64)	20.09-s009: Exiting on Dec 03, 2026 at 00:00:59 IST  (total: 00:00:00)
